@@ -1,0 +1,189 @@
+[
+  {
+    "id": "enemy_meeting",
+    "name": "无效会议",
+    "baseHp": 20,
+    "baseFloor": 1,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "addJunk", "value": 1, "description": "塞 1 张废牌" },
+          { "type": "addJunk", "value": 1, "description": "塞 1 张废牌" },
+          { "type": "attack", "value": 4, "description": "攻击 4" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy_report",
+    "name": "周报怪",
+    "baseHp": 24,
+    "baseFloor": 1,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "attack", "value": 6, "description": "攻击 6" },
+          { "type": "block", "value": 5, "description": "获得 5 护甲" },
+          { "type": "attack", "value": 9, "description": "攻击 9" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy_client",
+    "name": "甲方",
+    "baseHp": 30,
+    "baseFloor": 2,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "attack", "value": 7, "description": "攻击 7" },
+          { "type": "debuff", "value": 1, "effect": "discardHand", "description": "需求变更：你弃 1 张手牌" },
+          { "type": "attack", "value": 10, "description": "攻击 10" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy_hr",
+    "name": "HR",
+    "baseHp": 28,
+    "baseFloor": 3,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "debuff", "value": 0, "effect": "restrictAttack", "description": "约谈：下回合不能打出攻击牌" },
+          { "type": "attack", "value": 8, "description": "攻击 8" },
+          { "type": "debuff", "value": 0, "effect": "restrictAttack", "description": "约谈：下回合不能打出攻击牌" },
+          { "type": "attack", "value": 12, "description": "攻击 12" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy_colleague",
+    "name": "甩锅同事",
+    "baseHp": 26,
+    "baseFloor": 3,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "attack", "value": 7, "description": "攻击 7" },
+          { "type": "special", "value": 6, "extra": 3, "effect": "reflect", "description": "获得 6 护甲，受到伤害时反弹 3" },
+          { "type": "attack", "value": 9, "description": "攻击 9" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy_kpi",
+    "name": "KPI 魔",
+    "baseHp": 35,
+    "baseFloor": 4,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "attack", "value": 6, "description": "攻击 6" },
+          { "type": "buff", "value": 2, "description": "强化：攻击力 +2" },
+          { "type": "attack", "value": 8, "description": "攻击 8" },
+          { "type": "buff", "value": 2, "description": "强化：攻击力 +2" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy_overtime",
+    "name": "加班鬼",
+    "baseHp": 32,
+    "baseFloor": 5,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "attack", "value": 5, "extra": 5, "description": "连击：攻击 5 + 攻击 5" },
+          { "type": "special", "value": 0, "effect": "charge", "description": "蓄力：下回合伤害翻倍" },
+          { "type": "attack", "value": 10, "extra": 10, "description": "连击：攻击 10 + 攻击 10" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enemy_backstab",
+    "name": "背刺者",
+    "baseHp": 30,
+    "baseFloor": 6,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "attack", "value": 6, "description": "攻击 6" },
+          { "type": "special", "value": 16, "extra": 6, "effect": "backstab", "description": "背刺：手牌≥4 时造成 16，否则 6" },
+          { "type": "attack", "value": 6, "description": "攻击 6" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss_wang",
+    "name": "王总",
+    "baseHp": 60,
+    "baseFloor": 5,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "block", "value": 10, "description": "画饼：获得 10 护甲" },
+          { "type": "attack", "value": 12, "description": "压榨：攻击 12" },
+          { "type": "addJunk", "value": 3, "description": "裁员：塞 3 张废牌" }
+        ]
+      },
+      {
+        "hpThreshold": 0.5,
+        "pattern": [
+          { "type": "attack", "value": 14, "description": "压榨：攻击 14" },
+          { "type": "addJunk", "value": 2, "description": "裁员：塞 2 张废牌" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss_ceo",
+    "name": "CEO",
+    "baseHp": 90,
+    "baseFloor": 7,
+    "affixes": [],
+    "phases": [
+      {
+        "hpThreshold": 1,
+        "pattern": [
+          { "type": "attack", "value": 8, "addJunk": 1, "description": "攻击 8，并塞 1 张废牌" },
+          { "type": "block", "value": 12, "description": "融资：获得 12 护甲" },
+          { "type": "attack", "value": 12, "description": "攻击 12" }
+        ]
+      },
+      {
+        "hpThreshold": 0.5,
+        "pattern": [
+          { "type": "special", "value": 1, "effect": "lockSlot", "description": "架构调整：锁定 1 个手牌槽" },
+          { "type": "attack", "value": 14, "description": "攻击 14" },
+          { "type": "attack", "value": 10, "addJunk": 2, "description": "攻击 10，并塞 2 张废牌" }
+        ]
+      }
+    ]
+  }
+]

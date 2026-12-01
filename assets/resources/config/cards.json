@@ -1,0 +1,342 @@
+[
+  {
+    "id": "moyu_001",
+    "name": "带薪发呆",
+    "cost": 1,
+    "rarity": "common",
+    "school": "moyu",
+    "type": "defense",
+    "target": "self",
+    "exhaust": false,
+    "text": "获得 4 护甲，抽 1 张。",
+    "effects": [
+      { "kind": "block", "value": 4 },
+      { "kind": "draw", "value": 1 }
+    ]
+  },
+  {
+    "id": "moyu_002",
+    "name": "摸鱼",
+    "cost": 0,
+    "rarity": "common",
+    "school": "moyu",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "抽 1 张，弃 1 张。",
+    "effects": [
+      { "kind": "draw", "value": 1 },
+      { "kind": "discard", "value": 1 }
+    ]
+  },
+  {
+    "id": "moyu_003",
+    "name": "咖啡续命",
+    "cost": 1,
+    "rarity": "common",
+    "school": "moyu",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "获得 2 点能量。",
+    "effects": [{ "kind": "energy", "value": 2 }]
+  },
+  {
+    "id": "moyu_004",
+    "name": "准点下班",
+    "cost": 2,
+    "rarity": "rare",
+    "school": "moyu",
+    "type": "attack",
+    "target": "all",
+    "exhaust": false,
+    "text": "弃掉所有手牌，每弃 1 张对随机敌人造成 3 伤害。",
+    "effects": [{ "kind": "discardDamage", "perCard": 3, "amount": "all" }]
+  },
+  {
+    "id": "moyu_005",
+    "name": "周报注水",
+    "cost": 1,
+    "rarity": "common",
+    "school": "moyu",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "造成 4 伤害；若手牌不超过 2 张，改为 8 伤害。",
+    "effects": [
+      { "kind": "damage", "value": 4, "condition": { "kind": "handSizeAtLeast", "value": 3 } },
+      { "kind": "damage", "value": 8, "condition": { "kind": "handSizeAtMost", "value": 2 } }
+    ]
+  },
+  {
+    "id": "moyu_006",
+    "name": "带薪年假",
+    "cost": 3,
+    "rarity": "epic",
+    "school": "moyu",
+    "type": "skill",
+    "target": "none",
+    "exhaust": false,
+    "text": "本回合敌人不行动。",
+    "effects": [{ "kind": "skipEnemyTurn" }]
+  },
+
+  {
+    "id": "guo_001",
+    "name": "甩锅",
+    "cost": 1,
+    "rarity": "rare",
+    "school": "shuaiguo",
+    "type": "defense",
+    "target": "self",
+    "exhaust": false,
+    "text": "获得 4 护甲；敌人下次攻击转移给另一个敌人。",
+    "effects": [
+      { "kind": "block", "value": 4 },
+      { "kind": "redirectAttack" }
+    ]
+  },
+  {
+    "id": "guo_002",
+    "name": "已离职",
+    "cost": 1,
+    "rarity": "common",
+    "school": "shuaiguo",
+    "type": "defense",
+    "target": "self",
+    "exhaust": false,
+    "text": "获得 8 护甲，本回合不能打出攻击牌。",
+    "effects": [
+      { "kind": "block", "value": 8 },
+      { "kind": "restrictAttack" }
+    ]
+  },
+  {
+    "id": "guo_003",
+    "name": "已读不回",
+    "cost": 1,
+    "rarity": "common",
+    "school": "shuaiguo",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "清除手中所有废牌。",
+    "effects": [{ "kind": "clearJunk" }]
+  },
+  {
+    "id": "guo_004",
+    "name": "踢皮球",
+    "cost": 2,
+    "rarity": "common",
+    "school": "shuaiguo",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "造成 6 伤害，获得 3 护甲。",
+    "effects": [
+      { "kind": "damage", "value": 6 },
+      { "kind": "block", "value": 3 }
+    ]
+  },
+  {
+    "id": "guo_005",
+    "name": "背锅",
+    "cost": 0,
+    "rarity": "common",
+    "school": "shuaiguo",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "失去 3 血，抽 2 张。",
+    "effects": [
+      { "kind": "loseHp", "value": 3 },
+      { "kind": "draw", "value": 2 }
+    ]
+  },
+  {
+    "id": "guo_006",
+    "name": "甩得一手好锅",
+    "cost": 3,
+    "rarity": "epic",
+    "school": "shuaiguo",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "本回合受到的伤害减半。",
+    "effects": [{ "kind": "damageReduction", "value": 0.5, "duration": "turn" }]
+  },
+
+  {
+    "id": "juan_001",
+    "name": "996",
+    "cost": 2,
+    "rarity": "common",
+    "school": "neijuan",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "造成 12 伤害，失去 3 血。",
+    "effects": [
+      { "kind": "damage", "value": 12 },
+      { "kind": "loseHp", "value": 3 }
+    ]
+  },
+  {
+    "id": "juan_002",
+    "name": "大小周",
+    "cost": 1,
+    "rarity": "common",
+    "school": "neijuan",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "造成 6 伤害，下回合能量 -1。",
+    "effects": [
+      { "kind": "damage", "value": 6 },
+      { "kind": "energyPenaltyNextTurn", "value": 1 }
+    ]
+  },
+  {
+    "id": "juan_003",
+    "name": "狼性文化",
+    "cost": 3,
+    "rarity": "rare",
+    "school": "neijuan",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "造成 15 伤害，本场战斗手牌槽 -1。",
+    "effects": [
+      { "kind": "damage", "value": 15 },
+      { "kind": "addSlots", "value": -1, "duration": "battle" }
+    ]
+  },
+  {
+    "id": "juan_004",
+    "name": "优化",
+    "cost": 2,
+    "rarity": "rare",
+    "school": "neijuan",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "消灭一个生命值低于 20% 的敌人。",
+    "effects": [{ "kind": "execute", "threshold": 0.2 }]
+  },
+  {
+    "id": "juan_005",
+    "name": "末位淘汰",
+    "cost": 2,
+    "rarity": "rare",
+    "school": "neijuan",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "弃 1 张手牌，造成其费用 ×5 的伤害。",
+    "effects": [{ "kind": "costDamage", "multiplier": 5 }]
+  },
+  {
+    "id": "juan_006",
+    "name": "福报",
+    "cost": 0,
+    "rarity": "rare",
+    "school": "neijuan",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "本回合伤害 +2，每打出 1 张牌失去 1 血。",
+    "effects": [
+      { "kind": "damageBonus", "value": 2, "duration": "turn" },
+      { "kind": "loseHpPerCard", "value": 1 }
+    ]
+  },
+
+  {
+    "id": "bing_001",
+    "name": "画饼",
+    "cost": 1,
+    "rarity": "common",
+    "school": "huabing",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "下回合抽牌 +1。",
+    "effects": [{ "kind": "nextTurnDraw", "value": 1 }]
+  },
+  {
+    "id": "bing_002",
+    "name": "期权",
+    "cost": 2,
+    "rarity": "rare",
+    "school": "huabing",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "本场战斗胜利时，额外获得 8 金币。",
+    "effects": [{ "kind": "goldOnWin", "value": 8 }]
+  },
+  {
+    "id": "bing_003",
+    "name": "晋升",
+    "cost": 2,
+    "rarity": "epic",
+    "school": "huabing",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "本局永久 +1 最大能量（最多 2 次）。",
+    "effects": [{ "kind": "maxEnergy", "value": 1 }]
+  },
+  {
+    "id": "bing_004",
+    "name": "团建",
+    "cost": 1,
+    "rarity": "common",
+    "school": "huabing",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "本场战斗手牌槽 +1。",
+    "effects": [{ "kind": "addSlots", "value": 1, "duration": "battle" }]
+  },
+  {
+    "id": "bing_005",
+    "name": "KPI 考核",
+    "cost": 2,
+    "rarity": "rare",
+    "school": "huabing",
+    "type": "attack",
+    "target": "single",
+    "exhaust": false,
+    "text": "造成 5 伤害，手牌每有 1 张额外 +2。",
+    "effects": [{ "kind": "handSizeDamage", "base": 5, "perCard": 2 }]
+  },
+  {
+    "id": "bing_006",
+    "name": "上市",
+    "cost": 3,
+    "rarity": "epic",
+    "school": "huabing",
+    "type": "skill",
+    "target": "self",
+    "exhaust": false,
+    "text": "本场战斗伤害 +50%，每回合结束失去 2 血。",
+    "effects": [
+      { "kind": "damageMultiplier", "value": 1.5, "duration": "battle" },
+      { "kind": "loseHpPerTurn", "value": 2 }
+    ]
+  },
+
+  {
+    "id": "junk_001",
+    "name": "无效会议",
+    "cost": 0,
+    "rarity": "common",
+    "school": "neutral",
+    "type": "junk",
+    "target": "none",
+    "exhaust": false,
+    "text": "毫无作用，只占一个手牌槽。",
+    "effects": []
+  }
+]

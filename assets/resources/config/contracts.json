@@ -1,0 +1,26 @@
+[
+  {
+    "id": "usury",
+    "name": "高利贷",
+    "description": "利息上限 +2，但每层开始扣 2 血。",
+    "effects": { "interestCap": 5, "hpPerLayer": -2 }
+  },
+  {
+    "id": "iron",
+    "name": "铁公鸡",
+    "description": "初始金币 20，但商店价格 +1。",
+    "effects": { "startGold": 20, "shopPriceDelta": 1 }
+  },
+  {
+    "id": "gambler",
+    "name": "赌徒",
+    "description": "每层随机获得 0–6 金。",
+    "effects": { "layerGoldRandomMax": 6 }
+  },
+  {
+    "id": "ascetic",
+    "name": "苦行僧",
+    "description": "不能买槽位，但每层回 2 血。",
+    "effects": { "noSlotPurchase": true, "hpPerLayer": 2 }
+  }
+]

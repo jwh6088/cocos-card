@@ -1,0 +1,11 @@
+{
+  /* Base configuration. Do not edit this field. */
+  "extends": "./temp/tsconfig.cocos.json",
+
+  /* Add your custom configuration here. */
+  "compilerOptions": {
+    "strict": false
+  },
+  /* 命令行工具目录不属于运行时资源，不参与引擎侧类型检查 */
+  "include": ["assets/**/*.ts"]
+}

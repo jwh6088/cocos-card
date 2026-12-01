@@ -1,0 +1,19 @@
+{
+  "name": "cocos-card",
+  "uuid": "7fbe4540-d6c5-443a-9901-8b2b121b0615",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "description": "《爆牌》职场题材单机卡牌肉鸽小游戏",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.node.json --noEmit",
+    "verify": "tsx tools/smoke-battle.ts && tsx tools/smoke-economy.ts",
+    "build:douyin": "bash tools/build-douyin.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
